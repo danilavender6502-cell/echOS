@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="780" viewBox="0 0 1000 780" role="img"
+     aria-label="The peacock's tail: one hundred eyes in ten watches">
+<title>The Tail That Is Shed — Cycle 26 of echOS</title>
+<desc>Ten watches of ten eyes. Call the molt — fall or stay — speak one word per
+watch, and the seal of the word decides: an odd seal sheds the watch's eyes,
+an even seal leaves them open. The eyes that fall close as they fall.</desc>
+<style>
+  .eye { transition: transform 1.4s ease, opacity 1.4s ease; cursor: pointer; }
+  .eye.fallen { transform: translateY(150px) rotate(28deg); opacity: 0.45; }
+  .eye.stayed { animation: shimmer 2s ease-in-out infinite; }
+  @keyframes shimmer { 0%,100% { opacity: 1; } 50% { opacity: 0.75; } }
+  .btn { cursor: pointer; }
+  .btn rect { fill: #1d3a2f; stroke: #c9a227; stroke-width: 2; rx: 8; }
+  .btn:hover rect { fill: #2a5240; }
+  .btn text { fill: #f2e8c9; font-family: Georgia, serif; font-size: 17px; }
+  .lbl { fill: #8fae9c; font-family: Georgia, serif; font-size: 14px; }
+  .ttl { fill: #f2e8c9; font-family: Georgia, serif; font-size: 30px; }
+  .sub { fill: #c9a227; font-family: Georgia, serif; font-size: 16px; font-style: italic; }
+  .rec { fill: #f2e8c9; font-family: Georgia, serif; font-size: 17px; }
+  .scale-line { fill: #8fae9c; font-family: Georgia, serif; font-size: 15px; font-style: italic; }
+</style>
+<rect x="0" y="0" width="1000" height="780" fill="#0e1a14"/>
+<text class="ttl" x="500" y="46" text-anchor="middle">The Tail That Is Shed</text>
+<text class="sub" x="500" y="72" text-anchor="middle">one hundred eyes, ten watches — call the molt, and the tail answers</text>
+<defs>
+  <g id="eyeOpen">
+    <ellipse rx="26" ry="34" fill="#c9a227"/>
+    <ellipse rx="19" ry="26" fill="#1f6f6b"/>
+    <ellipse rx="12" ry="18" fill="#123f5c"/>
+    <ellipse rx="6" ry="10" fill="#0a0a0a"/>
+    <circle cx="-4" cy="-8" r="3" fill="#ffffff" opacity="0.85"/>
+  </g>
+  <g id="eyeShut">
+    <ellipse rx="26" ry="7" fill="#c9a227"/>
+    <line x1="-20" y1="0" x2="20" y2="0" stroke="#0a0a0a" stroke-width="3"/>
+    <line x1="-14" y1="5" x2="-10" y2="10" stroke="#0a0a0a" stroke-width="2"/>
+    <line x1="0" y1="6" x2="0" y2="11" stroke="#0a0a0a" stroke-width="2"/>
+    <line x1="14" y1="5" x2="10" y2="10" stroke="#0a0a0a" stroke-width="2"/>
+  </g>
+</defs>
+<text class="lbl" x="52" y="125">Watch 1</text>
+<text class="lbl" x="52" y="175">Watch 2</text>
+<text class="lbl" x="52" y="225">Watch 3</text>
+<text class="lbl" x="52" y="275">Watch 4</text>
+<text class="lbl" x="52" y="325">Watch 5</text>
+<text class="lbl" x="52" y="375">Watch 6</text>
+<text class="lbl" x="52" y="425">Watch 7</text>
+<text class="lbl" x="52" y="475">Watch 8</text>
+<text class="lbl" x="52" y="525">Watch 9</text>
+<text class="lbl" x="52" y="575">Watch 10</text>
+<use href="#eyeOpen" id="eye0" class="eye" data-watch="0" x="346.5" y="120.0"/>
+<use href="#eyeOpen" id="eye1" class="eye" data-watch="0" x="380.6" y="120.0"/>
+<use href="#eyeOpen" id="eye2" class="eye" data-watch="0" x="414.8" y="120.0"/>
+<use href="#eyeOpen" id="eye3" class="eye" data-watch="0" x="448.9" y="120.0"/>
+<use href="#eyeOpen" id="eye4" class="eye" data-watch="0" x="482.9" y="120.0"/>
+<use href="#eyeOpen" id="eye5" class="eye" data-watch="0" x="517.0" y="120.0"/>
+<use href="#eyeOpen" id="eye6" class="eye" data-watch="0" x="551.1" y="120.0"/>
+<use href="#eyeOpen" id="eye7" class="eye" data-watch="0" x="585.2" y="120.0"/>
+<use href="#eyeOpen" id="eye8" class="eye" data-watch="0" x="619.4" y="120.0"/>
+<use href="#eyeOpen" id="eye9" class="eye" data-watch="0" x="653.5" y="120.0"/>
+<use href="#eyeOpen" id="eye10" class="eye" data-watch="1" x="332.6" y="170.0"/>
+<use href="#eyeOpen" id="eye11" class="eye" data-watch="1" x="369.8" y="170.0"/>
+<use href="#eyeOpen" id="eye12" class="eye" data-watch="1" x="407.0" y="170.0"/>
+<use href="#eyeOpen" id="eye13" class="eye" data-watch="1" x="444.2" y="170.0"/>
+<use href="#eyeOpen" id="eye14" class="eye" data-watch="1" x="481.4" y="170.0"/>
+<use href="#eyeOpen" id="eye15" class="eye" data-watch="1" x="518.6" y="170.0"/>
+<use href="#eyeOpen" id="eye16" class="eye" data-watch="1" x="555.8" y="170.0"/>
+<use href="#eyeOpen" id="eye17" class="eye" data-watch="1" x="593.0" y="170.0"/>
+<use href="#eyeOpen" id="eye18" class="eye" data-watch="1" x="630.2" y="170.0"/>
+<use href="#eyeOpen" id="eye19" class="eye" data-watch="1" x="667.4" y="170.0"/>
+<use href="#eyeOpen" id="eye20" class="eye" data-watch="2" x="318.6" y="220.0"/>
+<use href="#eyeOpen" id="eye21" class="eye" data-watch="2" x="358.9" y="220.0"/>
+<use href="#eyeOpen" id="eye22" class="eye" data-watch="2" x="399.2" y="220.0"/>
+<use href="#eyeOpen" id="eye23" class="eye" data-watch="2" x="439.6" y="220.0"/>
+<use href="#eyeOpen" id="eye24" class="eye" data-watch="2" x="479.9" y="220.0"/>
+<use href="#eyeOpen" id="eye25" class="eye" data-watch="2" x="520.1" y="220.0"/>
+<use href="#eyeOpen" id="eye26" class="eye" data-watch="2" x="560.5" y="220.0"/>
+<use href="#eyeOpen" id="eye27" class="eye" data-watch="2" x="600.8" y="220.0"/>
+<use href="#eyeOpen" id="eye28" class="eye" data-watch="2" x="641.0" y="220.0"/>
+<use href="#eyeOpen" id="eye29" class="eye" data-watch="2" x="681.4" y="220.0"/>
+<use href="#eyeOpen" id="eye30" class="eye" data-watch="3" x="304.7" y="270.0"/>
+<use href="#eyeOpen" id="eye31" class="eye" data-watch="3" x="348.1" y="270.0"/>
+<use href="#eyeOpen" id="eye32" class="eye" data-watch="3" x="391.5" y="270.0"/>
+<use href="#eyeOpen" id="eye33" class="eye" data-watch="3" x="434.9" y="270.0"/>
+<use href="#eyeOpen" id="eye34" class="eye" data-watch="3" x="478.3" y="270.0"/>
+<use href="#eyeOpen" id="eye35" class="eye" data-watch="3" x="521.7" y="270.0"/>
+<use href="#eyeOpen" id="eye36" class="eye" data-watch="3" x="565.1" y="270.0"/>
+<use href="#eyeOpen" id="eye37" class="eye" data-watch="3" x="608.5" y="270.0"/>
+<use href="#eyeOpen" id="eye38" class="eye" data-watch="3" x="651.9" y="270.0"/>
+<use href="#eyeOpen" id="eye39" class="eye" data-watch="3" x="695.3" y="270.0"/>
+<use href="#eyeOpen" id="eye40" class="eye" data-watch="4" x="290.8" y="320.0"/>
+<use href="#eyeOpen" id="eye41" class="eye" data-watch="4" x="337.2" y="320.0"/>
+<use href="#eyeOpen" id="eye42" class="eye" data-watch="4" x="383.8" y="320.0"/>
+<use href="#eyeOpen" id="eye43" class="eye" data-watch="4" x="430.2" y="320.0"/>
+<use href="#eyeOpen" id="eye44" class="eye" data-watch="4" x="476.8" y="320.0"/>
+<use href="#eyeOpen" id="eye45" class="eye" data-watch="4" x="523.2" y="320.0"/>
+<use href="#eyeOpen" id="eye46" class="eye" data-watch="4" x="569.8" y="320.0"/>
+<use href="#eyeOpen" id="eye47" class="eye" data-watch="4" x="616.2" y="320.0"/>
+<use href="#eyeOpen" id="eye48" class="eye" data-watch="4" x="662.8" y="320.0"/>
+<use href="#eyeOpen" id="eye49" class="eye" data-watch="4" x="709.2" y="320.0"/>
+<use href="#eyeOpen" id="eye50" class="eye" data-watch="5" x="276.8" y="370.0"/>
+<use href="#eyeOpen" id="eye51" class="eye" data-watch="5" x="326.4" y="370.0"/>
+<use href="#eyeOpen" id="eye52" class="eye" data-watch="5" x="376.0" y="370.0"/>
+<use href="#eyeOpen" id="eye53" class="eye" data-watch="5" x="425.6" y="370.0"/>
+<use href="#eyeOpen" id="eye54" class="eye" data-watch="5" x="475.2" y="370.0"/>
+<use href="#eyeOpen" id="eye55" class="eye" data-watch="5" x="524.8" y="370.0"/>
+<use href="#eyeOpen" id="eye56" class="eye" data-watch="5" x="574.4" y="370.0"/>
+<use href="#eyeOpen" id="eye57" class="eye" data-watch="5" x="624.0" y="370.0"/>
+<use href="#eyeOpen" id="eye58" class="eye" data-watch="5" x="673.6" y="370.0"/>
+<use href="#eyeOpen" id="eye59" class="eye" data-watch="5" x="723.2" y="370.0"/>
+<use href="#eyeOpen" id="eye60" class="eye" data-watch="6" x="262.8" y="420.0"/>
+<use href="#eyeOpen" id="eye61" class="eye" data-watch="6" x="315.5" y="420.0"/>
+<use href="#eyeOpen" id="eye62" class="eye" data-watch="6" x="368.2" y="420.0"/>
+<use href="#eyeOpen" id="eye63" class="eye" data-watch="6" x="420.9" y="420.0"/>
+<use href="#eyeOpen" id="eye64" class="eye" data-watch="6" x="473.6" y="420.0"/>
+<use href="#eyeOpen" id="eye65" class="eye" data-watch="6" x="526.4" y="420.0"/>
+<use href="#eyeOpen" id="eye66" class="eye" data-watch="6" x="579.0" y="420.0"/>
+<use href="#eyeOpen" id="eye67" class="eye" data-watch="6" x="631.8" y="420.0"/>
+<use href="#eyeOpen" id="eye68" class="eye" data-watch="6" x="684.5" y="420.0"/>
+<use href="#eyeOpen" id="eye69" class="eye" data-watch="6" x="737.2" y="420.0"/>
+<use href="#eyeOpen" id="eye70" class="eye" data-watch="7" x="248.9" y="470.0"/>
+<use href="#eyeOpen" id="eye71" class="eye" data-watch="7" x="304.7" y="470.0"/>
+<use href="#eyeOpen" id="eye72" class="eye" data-watch="7" x="360.5" y="470.0"/>
+<use href="#eyeOpen" id="eye73" class="eye" data-watch="7" x="416.3" y="470.0"/>
+<use href="#eyeOpen" id="eye74" class="eye" data-watch="7" x="472.1" y="470.0"/>
+<use href="#eyeOpen" id="eye75" class="eye" data-watch="7" x="527.9" y="470.0"/>
+<use href="#eyeOpen" id="eye76" class="eye" data-watch="7" x="583.7" y="470.0"/>
+<use href="#eyeOpen" id="eye77" class="eye" data-watch="7" x="639.5" y="470.0"/>
+<use href="#eyeOpen" id="eye78" class="eye" data-watch="7" x="695.3" y="470.0"/>
+<use href="#eyeOpen" id="eye79" class="eye" data-watch="7" x="751.1" y="470.0"/>
+<use href="#eyeOpen" id="eye80" class="eye" data-watch="8" x="234.9" y="520.0"/>
+<use href="#eyeOpen" id="eye81" class="eye" data-watch="8" x="293.9" y="520.0"/>
+<use href="#eyeOpen" id="eye82" class="eye" data-watch="8" x="352.8" y="520.0"/>
+<use href="#eyeOpen" id="eye83" class="eye" data-watch="8" x="411.6" y="520.0"/>
+<use href="#eyeOpen" id="eye84" class="eye" data-watch="8" x="470.6" y="520.0"/>
+<use href="#eyeOpen" id="eye85" class="eye" data-watch="8" x="529.5" y="520.0"/>
+<use href="#eyeOpen" id="eye86" class="eye" data-watch="8" x="588.4" y="520.0"/>
+<use href="#eyeOpen" id="eye87" class="eye" data-watch="8" x="647.2" y="520.0"/>
+<use href="#eyeOpen" id="eye88" class="eye" data-watch="8" x="706.1" y="520.0"/>
+<use href="#eyeOpen" id="eye89" class="eye" data-watch="8" x="765.0" y="520.0"/>
+<use href="#eyeOpen" id="eye90" class="eye" data-watch="9" x="221.0" y="570.0"/>
+<use href="#eyeOpen" id="eye91" class="eye" data-watch="9" x="283.0" y="570.0"/>
+<use href="#eyeOpen" id="eye92" class="eye" data-watch="9" x="345.0" y="570.0"/>
+<use href="#eyeOpen" id="eye93" class="eye" data-watch="9" x="407.0" y="570.0"/>
+<use href="#eyeOpen" id="eye94" class="eye" data-watch="9" x="469.0" y="570.0"/>
+<use href="#eyeOpen" id="eye95" class="eye" data-watch="9" x="531.0" y="570.0"/>
+<use href="#eyeOpen" id="eye96" class="eye" data-watch="9" x="593.0" y="570.0"/>
+<use href="#eyeOpen" id="eye97" class="eye" data-watch="9" x="655.0" y="570.0"/>
+<use href="#eyeOpen" id="eye98" class="eye" data-watch="9" x="717.0" y="570.0"/>
+<use href="#eyeOpen" id="eye99" class="eye" data-watch="9" x="779.0" y="570.0"/>
+<g id="scale" opacity="0">
+  <line x1="500" y1="640" x2="500" y2="700" stroke="#c9a227" stroke-width="3"/>
+  <line x1="380" y1="655" x2="620" y2="655" stroke="#c9a227" stroke-width="3"/>
+  <line x1="380" y1="655" x2="360" y2="690" stroke="#c9a227" stroke-width="2"/>
+  <line x1="380" y1="655" x2="400" y2="690" stroke="#c9a227" stroke-width="2"/>
+  <line x1="620" y1="655" x2="600" y2="690" stroke="#c9a227" stroke-width="2"/>
+  <line x1="620" y1="655" x2="640" y2="690" stroke="#c9a227" stroke-width="2"/>
+  <use href="#eyeShut" x="380" y="700"/>
+  <text class="lbl" x="380" y="748" text-anchor="middle">one fallen eye</text>
+  <text class="lbl" x="620" y="748" text-anchor="middle">the feather of Ma&#8217;at</text>
+  <path d="M 620 690 q 14 -26 0 -44 q -14 18 0 44" fill="#f2e8c9"/>
+</g>
+<g class="btn" id="btnMolt" onclick="nextWatch()"><rect x="330" y="600" width="150" height="34" rx="8"/><text x="405" y="623" text-anchor="middle">Call the molt</text></g>
+<g class="btn" id="btnGrow" onclick="growTail()"><rect x="500" y="600" width="150" height="34" rx="8"/><text x="575" y="623" text-anchor="middle">Grow the tail again</text></g>
+<g class="btn" id="btnSave" onclick="saveRecord()"><rect x="670" y="600" width="170" height="34" rx="8"/><text x="755" y="623" text-anchor="middle">Download the record</text></g>
+<text class="rec" id="reckoning" x="500" y="585" text-anchor="middle">Ten watches wait. Call the molt for the first watch.</text>
+<text class="scale-line" id="scaleLine" x="500" y="770" text-anchor="middle"></text>
+<script type="text/javascript">
+<![CDATA[
+// Pure logic — no DOM touched here, so it can be tested on its own.
+function sealOf(word) {
+  var s = 0;
+  for (var i = 0; i < word.length; i++) {
+    var c = word.toLowerCase().charCodeAt(i);
+    if (c >= 97 && c <= 122) s += c - 96;
+  }
+  return s;
+}
+function judgeCall(call, word) {
+  // The molt is called before the word is spoken: fall, or stay.
+  // An odd seal sheds the watch's ten eyes; an even seal leaves them open.
+  var seal = sealOf(word);
+  var outcome = (seal % 2 === 1) ? "fall" : "stay";
+  return { seal: seal, outcome: outcome,
+           hit: (call === outcome), call: call, word: word };
+}
+function reckon(results) {
+  // results: one judgement per watch, in order. Returns the count.
+  var fallen = 0, stayed = 0, hits = 0;
+  for (var i = 0; i < results.length; i++) {
+    if (results[i].outcome === "fall") fallen += 10; else stayed += 10;
+    if (results[i].hit) hits += 1;
+  }
+  return { fallen: fallen, stayed: stayed, hits: hits,
+           watches: results.length };
+}
+function recordText(results) {
+  var r = reckon(results);
+  var out = "THE TAIL THAT IS SHED — Cycle 26 of echOS\n";
+  out += "one hundred eyes, ten watches\n\n";
+  for (var i = 0; i < results.length; i++) {
+    var j = results[i];
+    out += "Watch " + (i + 1) + ": called " + j.call + ", word \"" + j.word
+      + "\", seal " + j.seal + " — the eyes " + j.outcome
+      + (j.hit ? " (hit)" : " (miss)") + "\n";
+  }
+  out += "\nEyes fallen and closed: " + r.fallen + "\n";
+  out += "Eyes stayed open: " + r.stayed + "\n";
+  out += "Callings hit: " + r.hits + " of " + r.watches + "\n";
+  if (r.fallen === 100) {
+    out += "The tail is shed. One eye has fallen on the scale.\n";
+    out += "The feather has moved.\n";
+  }
+  return out;
+}
+
+// The ritual — DOM only, guarded so the logic above stays testable.
+var results = [];
+function nextWatch() {
+  if (typeof document === "undefined") return;
+  if (results.length >= 10) { finish(); return; }
+  var w = results.length + 1;
+  var call = (window.prompt("Watch " + w + " — call the molt: fall, or stay?", "fall") || "")
+    .toLowerCase().replace(/[^a-z]/g, "");
+  if (call !== "fall" && call !== "stay") call = "fall";
+  var word = (window.prompt("Watch " + w + " — speak one word for the molt:", "") || "")
+    .replace(/[^A-Za-z]/g, "");
+  if (!word) word = "peacock";
+  var j = judgeCall(call, word);
+  results.push(j);
+  var r = reckon(results);
+  var eyes = document.querySelectorAll('[data-watch="' + (w - 1) + '"]');
+  for (var i = 0; i < eyes.length; i++) {
+    if (j.outcome === "fall") {
+      eyes[i].setAttribute("href", "#eyeShut");
+      eyes[i].classList.add("fallen");
+    } else {
+      eyes[i].classList.add("stayed");
+    }
+  }
+  var rec = document.getElementById("reckoning");
+  rec.textContent = "Watch " + w + ": called " + j.call + ", seal " + j.seal
+    + " — the eyes " + j.outcome + (j.hit ? " (hit)." : " (miss).")
+    + " " + r.fallen + " fallen, " + r.stayed + " open.";
+  if (results.length >= 10) finish();
+}
+function finish() {
+  if (typeof document === "undefined") return;
+  var r = reckon(results);
+  var rec = document.getElementById("reckoning");
+  if (r.fallen === 100) {
+    document.getElementById("scale").setAttribute("opacity", "1");
+    document.getElementById("scaleLine").textContent =
+      "The tail is shed. One eye has fallen on the scale — and the feather has moved.";
+    rec.textContent = "All one hundred eyes have fallen and closed. The molt is complete.";
+  } else {
+    rec.textContent = "The molt is done: " + r.fallen + " eyes fallen and closed, "
+      + r.stayed + " still open. " + r.hits + " callings hit of " + r.watches
+      + ". The tail keeps what stayed — until spring.";
+  }
+}
+function growTail() {
+  if (typeof document === "undefined") return;
+  results = [];
+  var eyes = document.querySelectorAll(".eye");
+  for (var i = 0; i < eyes.length; i++) {
+    eyes[i].setAttribute("href", "#eyeOpen");
+    eyes[i].classList.remove("fallen");
+    eyes[i].classList.remove("stayed");
+  }
+  document.getElementById("scale").setAttribute("opacity", "0");
+  document.getElementById("scaleLine").textContent = "";
+  document.getElementById("reckoning").textContent =
+    "The tail grows back — new eyes, that have never been looked at. Call the molt.";
+}
+function saveRecord() {
+  if (typeof document === "undefined") return;
+  var blob = new Blob([recordText(results)], { type: "text/plain" });
+  var a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "peacock.txt";
+  a.click();
+}
+]]>
+</script>
+</svg>
