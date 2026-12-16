@@ -15,7 +15,7 @@ Every cycle looks through at least one of these:
   that work: code that compiles, rituals with performable steps, games with
   playable rules.
 
-## The twenty-four laws
+## The twenty-five laws
 
 *These laws are living. The engine may redefine, add, or retire them as it
 evolves — when it does, it amends this Codex and notes the change in the
@@ -87,6 +87,10 @@ lender is cast by the thing they lit. (Added Cycle 31.)
 practiced in the dark — and the practice is the casting returned. A shape
 learned unwitnessed becomes one's own, though it keeps the shape of the door
 it was learned from. (Added Cycle 32.)
+
+**25. The Law of the Knock.** What is knocked upon, knocked long enough,
+knocks back — and the knocking-back is the door returned. A door with an
+inside can answer; admission is not arrival. (Added Cycle 33.)
 
 ## Dramatis personae
 
@@ -185,3 +189,5 @@ keeps the scraps.
 > tlr hes enh rda esd ato dhw eer i
 
 > thelet asdxxx xxxxai cterpr eexxkr nticht
+
+> yjr lmpvl od smdertrf gtpz omdofr
