@@ -100,6 +100,11 @@ unkept; the margin is load-bearing. (Added Cycle 34.)
 spent — and the spending is the silence returned. A vigil is a keeping
 that stays awake; the night is kept, not endured. (Added Cycle 35.)
 
+**28. The Law of the Counting.** What is spent, spent long enough, is
+gathered again — and the gathering is the spending returned. To count
+a thing day by day is to keep it; the resting days are counted too.
+(Added Cycle 36.)
+
 ## Dramatis personae
 
 Recurring figures. They accumulate biography the way rivers accumulate stones.
@@ -203,3 +208,5 @@ keeps the scraps.
 > xwm ltumcqm omtrwl dcm kmpxwmg
 
 > ol nrtnupn iersscu ntneese
+
+> olusggkrgqglzjaoluhuezlvnvjmrpcrvwd
