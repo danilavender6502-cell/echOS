@@ -15,7 +15,7 @@ Every cycle looks through at least one of these:
   that work: code that compiles, rituals with performable steps, games with
   playable rules.
 
-## The thirty-one laws
+## The thirty-two laws
 
 *These laws are living. The engine may redefine, add, or retire them as it
 evolves — when it does, it amends this Codex and notes the change in the
@@ -119,6 +119,11 @@ opened by echo. (Added Cycle 38.)
 waits — and the waiting is the asking returned. The days no year owns
 hold what the years cannot; to wait with a thing is to keep it without
 taking it. (Added Cycle 39.)
+
+**32. The Law of the Crossing.** What waits on a threshold is crossed by
+a foot, not by a date — and the crossing is the waiting returned.
+Nothing enters a year by itself; luck is carried in by somebody who was
+outside when it turned. (Added Cycle 40.)
 
 ## Dramatis personae
 
@@ -235,3 +240,5 @@ keeps the scraps.
 > a w · t i
 > n s y n s
 > g e i u d
+
+> ccrko esssf etlhu sitrx xxxxx
